@@ -73,18 +73,6 @@ default: &default
   resolved_paths: ['vendor/matilda_core']
 ```
 
-## Configurazione
-
-Le configurazioni disponibili sono documentate nel file sorgente [**lib/matilda_core/config.rb**](https://github.com/ideonetwork/matilda-core/blob/master/lib/matilda_core/config.rb).
-
-Per configurare il modulo creare un file **/config/initializers/matilda_core.rb**:
-
-```ruby
-MatildaCore.configure do |config|
-  config.global_title = 'My App Name'
-end
-```
-
 ## Personalizzazione
 
 Tutto l'aspetto estetico dell'applicativo può essere personalizzato sovrascrivendo o personalizzando il CSS.
