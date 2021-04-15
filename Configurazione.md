@@ -26,7 +26,7 @@ module MyRailsApp
     # Initialize configuration defaults for originally generated Rails version.
     config.load_defaults 6.0
 
-    # Inizializer per sovrascrivere la configurazione di MatildaCore
+    # Inizializer per sovrascrivere la configurazione di MatildaCore.
     initializer 'edit_matilda_core_permissions_roles', after: 'matilda_core.add_memberships_permissions_roles' do |app|
       MatildaCore.config.memberships_permissions_roles = MatildaCore.config.memberships_permissions_roles.reject { |p| p[:name] == 'matilda_core.admin' }
     end
