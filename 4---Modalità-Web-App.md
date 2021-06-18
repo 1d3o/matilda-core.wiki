@@ -2,4 +2,8 @@ Matilda supporta due versioni di interfaccia grafica: l'interfaccia standard e u
 
 # Attivazione della modalità Web-App
 
-...
+## Installare react-rails nel progetto
+
+Per utilizzare la modalità Web-App è necessario installare la gemma react-rails.
+
+https://github.com/reactjs/react-rails
