@@ -36,7 +36,7 @@ A questo punto è possibile aggiungere il proprio codice CSS o Javascript all'in
 Tutte le variabili SCSS utilizzate dal modulo sono definite sul file parziale **/vendor/matilda_core/style/_variables.scss**. L'importazione del resto dei file parziali necessari è dichiarata sul file parziale  **/vendor/matilda_core/style/_imports.scss**. Per sovrascrivere le variabili SCSS di default basta copiare il contenuto del file **/vendor/matilda_core/style/_variables.scss** in un proprio file (esempio: **/app/javascript/style/_variables.scss**) e modificare il file **/app/javascript/style/main.scss** come di seguito:
 
 ```scss
-// @import '../../../vendor/matilda_core_front/style/main';
+// @import '../../../vendor/matilda_core/style/main';
 @import 'variables';
-@import '../../../vendor/matilda_core_front/style/imports';
+@import '../../../vendor/matilda_core/style/imports';
 ```
