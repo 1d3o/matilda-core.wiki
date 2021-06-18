@@ -23,26 +23,8 @@ rails db:migrate
 ```shell
 rails matilda_core:install:front
 ```
-Il comando eseguito crea una copia di tutti i sorgenti javascript e scss in **/vendor/matilda_core**.
 
-4. Installare le dipendenze front-end modificando il file **/package.json**
-
-```js
-{
-  "name": "app_name",
-  "private": true,
-  "dependencies": {
-    "@matilda/core": "file:./vendor/matilda_core",
-    // ...
-  },
-  "version": "0.1.0",
-  "devDependencies": {
-    // ...
-  }
-}
-```
-
-5. Creare un file di configurazione in **/config/initializers/matilda_core.rb** e inserire il seguente codice
+4. Creare un file di configurazione in **/config/initializers/matilda_core.rb** e inserire il seguente codice
 
 ```ruby
 MatildaCore.configure do |config|
@@ -50,7 +32,7 @@ MatildaCore.configure do |config|
 end
 ```
 
-6. Aggiungere le rotte sul file **/config/routes.rb**
+5. Aggiungere le rotte sul file **/config/routes.rb**
 
 ```ruby
 Rails.application.routes.draw do
@@ -59,16 +41,10 @@ Rails.application.routes.draw do
 end
 ```
 
-7. Aggiungere un file **/app/javascript/packs/matilda.js** per eseguire il require dei moduli di Matilda
-
-```javascript
-import '../../../vendor/matilda_core/loader.js'
-```
-
-8. Aggiungere sul file di configurazione di webpacker, nell'array **resolved_paths** la path del modulo di Matilda
+6. Aggiungere sul file di configurazione di webpacker, nell'array **resolved_paths** la path del modulo di Matilda
 
 ```yaml
 default: &default
   #...
-  resolved_paths: ['vendor/matilda_core']
+  additional_paths: ['vendor/matilda_core_front']
 ```
