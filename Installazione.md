@@ -4,14 +4,16 @@ Matilda Core è il modulo principale per la creazione di pannelli di amministraz
 
 Il processo di installazione di Matilda Core rispetta l'installazione standard di un [Rails Engine](https://guides.rubyonrails.org/engines.html). Le sole variazioni riguardano la gestione dei moduli front-end al fine di permettere la personalizzazione e gestione degli assets tramite Webpacker.
 
-1. Aggiungere la gemma al Gemfile
+2. Installare nel progetto la gemma **"react-rails"**
+
+2. Aggiungere la gemma **"matilda_core"** al Gemfile
 
 ```ruby
 # /Gemfile
 gem 'matilda_core', git: 'https://github.com/ideonetwork/matilda-core'
 ```
 
-2. Installare ed eseguire le migrazioni
+3. Installare ed eseguire le migrazioni
 
 ```shell
 rails matilda_core:install:migrations
@@ -41,7 +43,7 @@ Rails.application.routes.draw do
 end
 ```
 
-6. Aggiungere sul file di configurazione di webpacker, nell'array **resolved_paths** la path del modulo di Matilda
+6. Aggiungere sul file di configurazione di webpacker, nell'array **additional_paths** la path del modulo di Matilda
 
 ```yaml
 default: &default
