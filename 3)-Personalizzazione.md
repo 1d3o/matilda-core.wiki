@@ -59,7 +59,6 @@ Creare un nuovo file **config/webpack/matildaTheme.js** con il seguente codice:
 
 ```javascript
 const getStyleRule = require('@rails/webpacker/package/utils/get_style_rule')
-const { getThemeVariables } = require('antd/dist/theme')
 
 module.exports = getStyleRule(/\.less$/i, false, [
   {
@@ -67,11 +66,7 @@ module.exports = getStyleRule(/\.less$/i, false, [
     options: {
       lessOptions: {
         modifyVars: {
-          ...getThemeVariables({
-            dark: true,
-            compact: true,
-          }),
-          'primary-color': "#39c486", 
+          'primary-color': "#273c75", 
         },
         javascriptEnabled: true
       }
