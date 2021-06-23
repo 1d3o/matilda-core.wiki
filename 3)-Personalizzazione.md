@@ -20,13 +20,13 @@ import '../scripts/main.js'
 2. Modificare il file **/app/javascript/style/main.scss** in modo da importare il main file CSS del modulo:
 
 ```scss
-@import '../../../vendor/matilda_core/style/main';
+@import 'matilda_core/style/main';
 ```
 
 3. Modificare il file **/app/javascript/scripts/main.js** in modo da importare il main file javascript del modulo:
 
 ```javascript
-import '../../../vendor/matilda_core/scripts/main'
+import 'matilda_core/scripts/main'
 ```
 
 A questo punto è possibile aggiungere il proprio codice CSS o Javascript all'interno dei file **/app/javascript/style/main.scss** e **/app/javascript/scripts/main.js**.
