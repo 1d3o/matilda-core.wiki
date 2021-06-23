@@ -85,3 +85,4 @@ const lessLoader = require('./lessLoader')
 environment.loaders.prepend('style', lessLoader)
 ```
 
+Source: https://medium.com/@gauravrakheja002/how-to-use-ant-design-dark-mode-in-rails-webpacker-react-8bcae73e9fe
