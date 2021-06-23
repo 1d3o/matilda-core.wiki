@@ -55,3 +55,33 @@ default: &default
     - .module.less       //add this
 ````
 
+Creare un nuovo file **config/webpack/lessLoader.js** con il seguente codice:
+
+```javascript
+const getStyleRule = require('@rails/webpacker/package/utils/get_style_rule')
+const { getThemeVariables } = require('antd/dist/theme')
+
+module.exports = getStyleRule(/\.less$/i, false, [
+  {
+    loader: 'less-loader',
+    options: {
+      modifyVars: {
+        ...getThemeVariables({
+          dark: true,
+          compact: true,
+        }),
+        'primary-color': "#39c486", 
+      },
+      javascriptEnabled: true,
+    },
+  }
+])
+```
+
+Modificare il file **config/webpack/environment.js** con il seguente codice:
+
+```javascript
+const lessLoader = require('./lessLoader')
+environment.loaders.prepend('style', lessLoader)
+```
+
