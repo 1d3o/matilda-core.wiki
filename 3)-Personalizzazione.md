@@ -33,3 +33,11 @@ A questo punto è possibile aggiungere il proprio codice CSS o Javascript all'in
 
 ## Sovrascrivere le variabili SCSS di ant-design
 
+Il front-end di Matilda è sviluppato attraverso lo UI-Kit Ant design. Per sovrascrivere le variabili di stile del modulo è necessario aggiungere a babel il supporto a ***less***. Per farlo modificare il file **babel.config.js** con il seguente codice:
+
+```javascript
+plugins:[
+  ...otherPlugins, 
+  ["import", {"libraryName": "antd", "style": true} ] // add this
+].filter(Boolean)
+```
