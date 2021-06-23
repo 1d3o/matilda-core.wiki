@@ -40,7 +40,7 @@ Modificare il file **babel.config.js** con il seguente codice:
 ```javascript
 plugins:[
   ...otherPlugins, 
-  ["import", {"libraryName": "antd", "style": true} ] // add this
+  ["import", {libraryName: "antd", style: true} ] // add this
 ].filter(Boolean)
 ```
 
