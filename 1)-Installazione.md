@@ -20,11 +20,10 @@ rails matilda_core:install:migrations
 rails db:migrate
 ```
 
-3. Copiare le dipendenze font-end nel proprio progetto attraverso l'installazione del front-end
+3. Installare le dipendenze font-end nel proprio progetto attraverso l'installazione del front-end
 
 ```shell
 rails matilda_core:install:front
-# rails matilda_core:install:front_legacy nel caso di installazione della versione legacy
 ```
 
 4. Creare un file di configurazione in **/config/initializers/matilda_core.rb** e inserire il seguente codice
