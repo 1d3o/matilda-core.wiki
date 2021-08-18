@@ -54,5 +54,5 @@ end
 ```yaml
 default: &default
   #...
-  additional_paths: ['vendor/matilda_core']
+  additional_paths: ['app/javascript/matilda_core']
 ```
