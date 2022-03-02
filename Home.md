@@ -1,8 +1,9 @@
 Welcome to the matilda-core wiki!
 
-# Installation
+# Installazione
 
-Il processo di installazione di Matilda Core rispetta l'installazione standard di un [Rails Engine](https://guides.rubyonrails.org/engines.html). Le sole variazioni riguardano la gestione dei moduli front-end al fine di permettere la personalizzazione e gestione degli assets.
+Il processo di installazione di Matilda Core rispetta l'installazione standard di un [Rails Engine](https://guides.rubyonrails.org/engines.html). Le sole variazioni riguardano la gestione dei moduli front-end al fine di permettere la personalizzazione e gestione degli assets tramite Webpack.
+Per la piena compatibilità si richiede l'utilizzo di jsbundling-rails e webpack (automaticamente configurati inizializzando un app con il comando rails new myapp -j)
 
 1. Aggiungere la gemma **"matilda_core"** e **react-rails** al Gemfile
 
